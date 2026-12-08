@@ -7,13 +7,19 @@ format:
 bibliography: myref.bib
 ---
 
-## <i class="bi bi-download me-2"></i>**Download my CV**
+::: {.page-head}
+[Curriculum vitae]{.eyebrow}
 
-<a class="cv-download" href="./ARMCV.pdf" download="ARMCV.pdf">Download here</a>
+# CV
+
+Education, interests, talks and community work. The full version is available as a PDF.
+
+<a class="cv-download" href="./ARMCV.pdf" download="ARMCV.pdf"><i class="bi bi-download"></i> Download CV (PDF)</a>
+:::
 
 
 <div style="font-size: 0.9em;">
-## <i class="bi bi-mortarboard me-2"></i>**Education**
+## <i class="bi bi-mortarboard me-2"></i>Education
 | **Degree**              | **Institution**                          | **Year** |
 |----------------------------|---------------------------------------------|-------------|
 | **PhD in Bioinformatics** | **University of Copenhagen** | **2019 - 2021** |

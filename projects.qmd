@@ -5,11 +5,15 @@ format:
         toc: false
 ---
 
-## **What I do**
+::: {.page-head}
+[Work]{.eyebrow}
 
-I'm part of a team that develops online training modules and offers support to researchers working with omics and clinical data. My work spans four connected areas: **building tools**, **consulting**, **advising research groups**, and **teaching** — all in service of making data science more reproducible, transparent, and FAIR.
+# What I do
+
+I'm part of a team that develops online training modules and offers support to researchers working with omics and clinical data. My work spans three connected areas: **building tools**, **consulting and advising research groups**, and **teaching** — all in service of making data science more reproducible, transparent, and FAIR.
 
 All materials I create — from workshops to web-based exercises — are freely available on the [project's website](https://hds-sandbox.github.io/).
+:::
 
 ::: {.panel-tabset}
 
@@ -27,17 +31,42 @@ As part of the national **Health Data Science Sandbox Project**, I collaborate o
 
 <a class="app-button-full" href="https://hub.docker.com/u/hdssandbox"><i class="bi bi-box-seam me-2"></i>Browse all our apps on Docker Hub</a>
 
-## <i class="bi bi-chat-dots me-2"></i>Consulting
+## <i class="bi bi-chat-dots me-2"></i>Consulting & Advising
 
-I provide 1:1 and team consultations to researchers who need hands-on help getting their analyses running reliably — choosing the right tools, troubleshooting HPC and containerized environments, and setting up pipelines that will keep working long after the initial setup. The goal is always the same: leave the group more self-sufficient than I found them.
+I provide 1:1 and team consultations and advise research groups on both the science and the infrastructure behind their analyses — from hands-on troubleshooting to planning a project before it starts. The goal is always the same: leave the group more self-sufficient than I found them.
 
-## <i class="bi bi-lightbulb me-2"></i>Research Advising
+::: {.card-grid}
+::: {.project-card}
+#### <i class="bi bi-diagram-3 me-2"></i>Omics & genomics
+- **GWAS** — study design, QC, association testing and interpretation
+- **Population & statistical genomics** analyses
+- **Transcriptomics**, especially **bulk RNA-seq**: from raw reads to differential expression
+- Choosing the right tools and methods for omics and clinical data
+:::
 
-Beyond day-to-day troubleshooting, I advise research groups on the bigger picture: structuring projects for Research Data Management (RDM) and FAIR compliance, planning reproducible workflows before a project starts, and thinking through how data and tools will be shared, reused, and maintained over time.
+::: {.project-card}
+#### <i class="bi bi-hdd-stack me-2"></i>Workflows, HPC & data
+- Reproducible pipelines with **Snakemake** and **Nextflow** (incl. nf-core)
+- Software environments with **Docker** and Conda
+- Troubleshooting analyses on academic **HPC** systems
+- **Research Data Management** and FAIR: structuring projects so data and tools can be shared, reused and maintained
+:::
+:::
 
 ## <i class="bi bi-mortarboard me-2"></i>Teaching & Training
 
-I regularly teach workshops and contribute to creating online training materials — covering both practical tools like **Git & GitHub**, **Snakemake & Nextflow**, **Docker & Conda**, **Cookiecutter**, and **Shiny Apps**, and specific topics in **genomics**, **transcriptomics**, and clinical data — increasingly with a focus on **AI tools** throughout.
+I regularly teach workshops and contribute to creating online training materials — covering both practical tools like **Git & GitHub**, **Snakemake & Nextflow**, **Docker & Conda**, **Cookiecutter**, and **Shiny Apps**, and specific topics such as **GWAS** and genomics, **bulk RNA-seq** and transcriptomics, and clinical data — increasingly with a focus on **AI tools** throughout.
+
+::: {.card-grid}
+::: {.project-card}
+#### [GWAS](https://hds-sandbox.github.io/GWAS_course/)
+An introduction to genome-wide association studies, focused on the *why* behind each step: GWAS statistics, relatedness and population structure, confounding and covariates, LD, imputation and fine-mapping, mixed models, heritability and meta-analysis.
+:::
+
+::: {.project-card}
+#### [Bulk RNA-seq](https://hds-sandbox.github.io/bulk_RNAseq_course/develop/)
+From sequencing reads to biological insight: experimental planning, preprocessing with the **nf-core/rnaseq** pipeline, exploratory analysis, differential expression with **DESeq2**, and functional analysis.
+:::
 
 ::: {.project-card}
 #### [Computational RDM](https://hds-sandbox.github.io/RDM_biodata_course/)
@@ -49,9 +78,10 @@ Helping omics researchers improve how they manage and organize their data and pr
 A go-to resource for researchers working on HPC, building workflows and pipelines, or running data science projects — all with reproducibility in mind: **Snakemake**, **Nextflow**, community pipelines like **nf-core**, and software management.
 :::
 
-::: {.project-card}
+::: {.project-card .span-2}
 #### AI for Biomedical Researchers <span class="badge-active">Active</span>
 A module I'm currently building to help researchers understand and apply AI tools — including LLMs — responsibly in their day-to-day biomedical research: practical use of LLMs, capabilities and limitations, and reproducible use of AI in scientific analysis.
+:::
 :::
 
 Beyond the Sandbox modules, I teach **PhD students and researchers** practical aspects of HPC onboarding, pipeline development, software management, and Research Data Management (RDM).

@@ -2,23 +2,45 @@ project:
   type: website
 
 website:
+  title: "Alba Refoyo Martínez"
   navbar:
     left:
       - href: index.qmd
-        text: Alba Refoyo Martinez
+        text: Home
       - href: projects.qmd
         text: Work
+      - href: publications.qmd
+        text: Research
       - href: cv.qmd
         text: CV
-      - href: publications.qmd
-        text: Publications
     right:
       - icon: linkedin
         href: https://dk.linkedin.com/in/albarefoyo
-        aria-label: LinkedIn 
+        aria-label: LinkedIn
       - icon: github
         href: https://github.com/albarema
         aria-label: GitHub
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=j4KBRm0AAAAJ
+        aria-label: Google Scholar
+      - icon: person-badge
+        href: https://orcid.org/0000-0002-3674-4007
+        aria-label: ORCID
+  page-footer:
+    left: "© 2026 Alba Refoyo Martínez · Health Data Science Center, University of Copenhagen"
+    right:
+      - icon: linkedin
+        href: https://dk.linkedin.com/in/albarefoyo
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/albarema
+        aria-label: GitHub
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=j4KBRm0AAAAJ
+        aria-label: Google Scholar
+      - icon: person-badge
+        href: https://orcid.org/0000-0002-3674-4007
+        aria-label: ORCID
 format:
   html:
     theme:
