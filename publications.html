@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>publications</title>
+<title>publications – Alba Refoyo Martínez</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -57,16 +57,17 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e3adbaa939bcd423dddc8c8a834270b4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-4de2da5e8af8a56ca594d71261300eb6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-cb61c712ca1a7fe70a83faed8e4da2d7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b348d5b559a602027a1f18095d1d555f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,7 +100,7 @@ div.csl-indent {
 <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body class="nav-fixed quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -122,6 +123,7 @@ div.csl-indent {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -151,13 +153,19 @@ div.csl-indent {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -249,6 +257,7 @@ div.csl-indent {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -263,29 +272,33 @@ div.csl-indent {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Alba Refoyo Martínez</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Alba Refoyo Martinez</span></a>
+<span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
 <span class="menu-text">Work</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./cv.html"> 
-<span class="menu-text">CV</span></a>
+    <a class="nav-link active" href="./publications.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./publications.html" aria-current="page"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -299,11 +312,22 @@ div.csl-indent {
 </i> 
 <span class="menu-text"></span></a>
   </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=j4KBRm0AAAAJ"> <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://orcid.org/0000-0002-3674-4007"> <i class="bi bi-person-badge" role="img" aria-label="ORCID">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -313,41 +337,155 @@ div.csl-indent {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
 
-<section id="my-research-career" class="level2">
-<h2 class="anchored" data-anchor-id="my-research-career">My research career</h2>
-<p>During my +7 years of experience as a research scientist at the University of Copenhagen, I have developed novel scientific software, written reproducible open-source computational pipelines, and performed mathematical modelling in large genomic datasets. I worked in human population genetics and the ancient DNA field and established fruitful collaborations with research groups of diverse backgrounds across the globe. This period, helped me develop some powerful skills:</p>
-<ul>
-<li>Data scientist - refining my bioinformatics skills and scientific computing using Python, R, snakemake, nextflow, docker and conda</li>
-<li>AI-assisted research - applying LLMs and AI tools to speed up scientific computing, data analysis, and troubleshooting</li>
-<li>Project management - leading and coordinating several research projects</li>
-<li>Communication skills - presenting research progress at +5 scientific conferences and producing manuscripts for high-impact journals</li>
-<li>Leadership - mentoring 2 master-level students during my PhD</li>
-<li>Event management - organising the logistics for +100 Scientists at a Danish conference, activities during the lab retreat for my research centre and a one-day PhD event for the GLOBE Institute</li>
-</ul>
-<section id="research-articles" class="level3">
-<h3 class="anchored" data-anchor-id="research-articles">Research articles</h3>
-<p>I have presented my research progress at +5 scientific conferences and produced manuscripts for high-impact journals. Here you can find a summary of the papers I have contributed to:</p>
-<ul>
-<li><strong>Faroese Whole Genomes Provide Insight into Ancestry and Recent Selection</strong> <span class="citation" data-cites="hamid2025faroese">(<a href="#ref-hamid2025faroese" role="doc-biblioref"><span class="nocase">Hamid et al.</span> 2025</a>)</span>: exploring how evolution shaped the genetics of North Atlantic populations</li>
-<li><strong>Faster Model-Based Estimation of Ancestry Proportions</strong> <span class="citation" data-cites="santander2024faster">(<a href="#ref-santander2024faster" role="doc-biblioref">Santander et al. 2024</a>)</span>: efficient software for inferring ancestry proportions</li>
-<li><strong>Circumpolar Population Structure, Diversity and Recent Evolutionary History of the Bearded Seal in Relation to Past and Present Icescapes</strong> <span class="citation" data-cites="mccarthy2025circumpolar">(<a href="#ref-mccarthy2025circumpolar" role="doc-biblioref"><span class="nocase">McCarthy et al.</span> 2025</a>)</span>: identifying highly differentiated genomic regions, which can complement research on health, physiology, and behaviour—key areas for informing conservation strategies for this species</li>
-<li><strong>Elevated Genetic Risk for Multiple Sclerosis Emerged in Steppe Pastoralist Population</strong> <span class="citation" data-cites="barrie2024elevated">(<a href="#ref-barrie2024elevated" role="doc-biblioref"><span class="nocase">Barrie et al.</span> 2024</a>)</span>: tracing disease-associated over thousands of years</li>
-<li><strong>The selection landscape and genetic legacy of ancient Eurasians</strong> <span class="citation" data-cites="irving2024selection">(<a href="#ref-irving2024selection" role="doc-biblioref"><span class="nocase">Irving-Pease et al.</span> 2024</a>)</span>: disease-associated variants identification and trait predictions of ancient humans</li>
-<li><strong>Population Genomics of Post-Glacial Western Eurasia</strong> <span class="citation" data-cites="allentoft2024population">(<a href="#ref-allentoft2024population" role="doc-biblioref"><span class="nocase">Allentoft, Sikora, Refoyo-Martı́nez, et al.</span> 2024</a>)</span>: demographic analyses and general population genetics analyses</li>
-<li><strong>100 ancient genomes show repeated population turnovers in Neolithic Denmark</strong><span class="citation" data-cites="allentoft2024100">(<a href="#ref-allentoft2024100" role="doc-biblioref"><span class="nocase">Allentoft, Sikora, Fischer, et al.</span> 2024</a>)</span>: demographic movements and genetic diversity resulting from the Neolithic transition</li>
-<li><strong>Vittrup Man–the Life-History of a Genetic Foreigner in Neolithic Denmark</strong> <span class="citation" data-cites="fischer2024vittrup">(<a href="#ref-fischer2024vittrup" role="doc-biblioref"><span class="nocase">Fischer et al.</span> 2024</a>)</span>: trait predictions of nordic ancient individuals</li>
-<li><strong>How Robust Are Cross-Population Signatures of Polygenic Adaptation in Humans?</strong> <span class="citation" data-cites="refoyo2021robust">(<a href="#ref-refoyo2021robust" role="doc-biblioref">Refoyo-Martı́nez et al. 2021</a>)</span>: GWAS robustness and portability to other ancestries</li>
-<li><strong>Identifying Loci Under Positive Selection in Complex Population Histories</strong> <span class="citation" data-cites="refoyo2019identifying">(<a href="#ref-refoyo2019identifying" role="doc-biblioref">Refoyo-Martı́nez et al. 2019</a>)</span>: graph-based identification of genomic variants</li>
-</ul>
+<div class="page-head">
+<p><span class="eyebrow">Research</span></p>
+<section id="my-research-career" class="level1">
+<h1>My research career</h1>
+<p>During 7+ years as a research scientist at the University of Copenhagen, I developed novel scientific software, wrote reproducible open-source computational pipelines, and performed mathematical modelling on large genomic datasets. I worked in human population genetics and ancient DNA, collaborating with research groups of diverse backgrounds across the globe.</p>
 </section>
-<section id="early-scientific-career" class="level3">
-<h3 class="anchored" data-anchor-id="early-scientific-career">Early scientific career</h3>
+</div>
+<section id="skills-i-built-along-the-way" class="level2">
+<h2 class="anchored" data-anchor-id="skills-i-built-along-the-way">Skills I built along the way</h2>
+<div class="skill-grid">
+<div class="skill">
+<p><strong>Data science</strong></p>
+<p>Bioinformatics and scientific computing with Python, R, Snakemake, Nextflow, Docker and Conda.</p>
+</div>
+<div class="skill">
+<p><strong>AI-assisted research</strong></p>
+<p>Applying LLMs and AI tools to speed up scientific computing, data analysis and troubleshooting.</p>
+</div>
+<div class="skill">
+<p><strong>Project management</strong></p>
+<p>Leading and coordinating several research projects.</p>
+</div>
+<div class="skill">
+<p><strong>Communication</strong></p>
+<p>Presenting at 5+ scientific conferences and writing manuscripts for high-impact journals.</p>
+</div>
+<div class="skill">
+<p><strong>Mentoring</strong></p>
+<p>Supervising two master’s students during my PhD.</p>
+</div>
+<div class="skill">
+<p><strong>Event management</strong></p>
+<p>Organising logistics for 100+ scientists at a Danish conference, lab retreats and a PhD day for the GLOBE Institute.</p>
+</div>
+</div>
+</section>
+<section id="research-articles" class="level2">
+<h2 class="anchored" data-anchor-id="research-articles">Research articles</h2>
+<p>A summary of the papers I have contributed to. Full references are listed at the bottom of the page; for my complete and up-to-date record, see <a href="https://scholar.google.com/citations?user=j4KBRm0AAAAJ">Google Scholar ↗</a> or <a href="https://orcid.org/0000-0002-3674-4007">ORCID ↗</a>.</p>
+<div class="pub-list">
+<div class="pub">
+<div class="pub-venue">
+<p>Antiquity · 2026</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Rødhals Man: a life at the end of the Mesolithic world</span> <span class="citation" data-cites="fischer2026rodhals">(<a href="#ref-fischer2026rodhals" role="doc-biblioref"><span class="nocase">Fischer et al.</span> 2026</a>)</span></p>
+<p>Reconstructing the life history of an individual living at the end of the Mesolithic.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>eLife · 2026</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Faroese whole genomes provide insight into ancestry and recent selection</span> <span class="citation" data-cites="hamid2025faroese">(<a href="#ref-hamid2025faroese" role="doc-biblioref"><span class="nocase">Hamid et al.</span> 2026</a>)</span></p>
+<p>Exploring how evolution shaped the genetics of North Atlantic populations.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Molecular Ecology · 2025</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Circumpolar population structure, diversity and recent evolutionary history of the bearded seal in relation to past and present icescapes</span> <span class="citation" data-cites="mccarthy2025circumpolar">(<a href="#ref-mccarthy2025circumpolar" role="doc-biblioref"><span class="nocase">McCarthy et al.</span> 2025</a>)</span></p>
+<p>Identifying highly differentiated genomic regions that complement research on health, physiology and behaviour — key for informing conservation strategies.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Peer Community Journal · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Faster model-based estimation of ancestry proportions</span> <span class="citation" data-cites="santander2024faster">(<a href="#ref-santander2024faster" role="doc-biblioref">Santander et al. 2024</a>)</span></p>
+<p>Efficient software for inferring ancestry proportions.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Nature · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Elevated genetic risk for multiple sclerosis emerged in steppe pastoralist populations</span> <span class="citation" data-cites="barrie2024elevated">(<a href="#ref-barrie2024elevated" role="doc-biblioref"><span class="nocase">Barrie et al.</span> 2024</a>)</span></p>
+<p>Tracing disease-associated variants over thousands of years.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Nature · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">The selection landscape and genetic legacy of ancient Eurasians</span> <span class="citation" data-cites="irving2024selection">(<a href="#ref-irving2024selection" role="doc-biblioref"><span class="nocase">Irving-Pease et al.</span> 2024</a>)</span></p>
+<p>Identifying disease-associated variants and predicting traits of ancient humans.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Nature · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Population genomics of post-glacial western Eurasia</span> <span class="citation" data-cites="allentoft2024population">(<a href="#ref-allentoft2024population" role="doc-biblioref"><span class="nocase">Allentoft, Sikora, Refoyo-Martı́nez, et al.</span> 2024</a>)</span></p>
+<p>Demographic and general population-genetic analyses.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Nature · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">100 ancient genomes show repeated population turnovers in Neolithic Denmark</span> <span class="citation" data-cites="allentoft2024100">(<a href="#ref-allentoft2024100" role="doc-biblioref"><span class="nocase">Allentoft, Sikora, Fischer, et al.</span> 2024</a>)</span></p>
+<p>Demographic movements and genetic diversity resulting from the Neolithic transition.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>PLOS ONE · 2024</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Vittrup Man — the life-history of a genetic foreigner in Neolithic Denmark</span> <span class="citation" data-cites="fischer2024vittrup">(<a href="#ref-fischer2024vittrup" role="doc-biblioref"><span class="nocase">Fischer et al.</span> 2024</a>)</span></p>
+<p>Trait predictions of Nordic ancient individuals.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Peer Community Journal · 2021</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">How robust are cross-population signatures of polygenic adaptation in humans?</span> <span class="citation" data-cites="refoyo2021robust">(<a href="#ref-refoyo2021robust" role="doc-biblioref">Refoyo-Martı́nez et al. 2021</a>)</span></p>
+<p>GWAS robustness and portability to other ancestries.</p>
+</div>
+</div>
+<div class="pub">
+<div class="pub-venue">
+<p>Genome Research · 2019</p>
+</div>
+<div class="pub-body">
+<p><span class="pub-title">Identifying loci under positive selection in complex population histories</span> <span class="citation" data-cites="refoyo2019identifying">(<a href="#ref-refoyo2019identifying" role="doc-biblioref">Refoyo-Martı́nez et al. 2019</a>)</span></p>
+<p>Graph-based identification of genomic variants.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="early-scientific-career" class="level2">
+<h2 class="anchored" data-anchor-id="early-scientific-career">Early scientific career</h2>
 <p>Before joining the University of Copenhagen, I gained my first research experience through projects that sparked my curiosity and inspired me to become a scientist. These early experiences played a key role in shaping my passion for research and set me on the path toward a career in bioinformatics.</p>
 <div style="font-size: 0.9em;">
 <table class="caption-top table">
@@ -391,7 +529,6 @@ div.csl-indent {
 
 
 </section>
-</section>
 
 <div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-allentoft2024100" class="csl-entry" role="listitem">
@@ -403,11 +540,14 @@ div.csl-indent {
 <div id="ref-barrie2024elevated" class="csl-entry" role="listitem">
 <span class="nocase">Barrie, William, Yaoling Yang, Evan K Irving-Pease, et al.</span> 2024. <span>“Elevated Genetic Risk for Multiple Sclerosis Emerged in Steppe Pastoralist Populations.”</span> <em>Nature</em> 625 (7994): 321–28.
 </div>
+<div id="ref-fischer2026rodhals" class="csl-entry" role="listitem">
+<span class="nocase">Fischer, Anders, John Meadows, Marie Louise Jørkov, et al.</span> 2026. <span>“R<span>ø</span>dhals Man: A Life at the End of the Mesolithic World.”</span> <em>Antiquity</em>, 1–17. <a href="https://doi.org/10.15184/aqy.2026.10476">https://doi.org/10.15184/aqy.2026.10476</a>.
+</div>
 <div id="ref-fischer2024vittrup" class="csl-entry" role="listitem">
 <span class="nocase">Fischer, Anders, Karl-Göran Sjögren, Theis Zetner Trolle Jensen, et al.</span> 2024. <span>“Vittrup Man–the Life-History of a Genetic Foreigner in Neolithic Denmark.”</span> <em>Plos One</em> 19 (2): e0297032.
 </div>
 <div id="ref-hamid2025faroese" class="csl-entry" role="listitem">
-<span class="nocase">Hamid, Iman, Ólavur Mortensen, Alba Refoyo-Martı́nez, et al.</span> 2025. <span>“Faroese Whole Genomes Provide Insight into Ancestry and Recent Selection.”</span> <em>bioRxiv</em>, 2025–05.
+<span class="nocase">Hamid, Iman, Ólavur Mortensen, Alba Refoyo-Martı́nez, et al.</span> 2026. <span>“Faroese Whole Genomes Provide Insight into Ancestry and Recent Selection.”</span> <em>eLife</em> 14: RP107428. <a href="https://doi.org/10.7554/eLife.107428">https://doi.org/10.7554/eLife.107428</a>.
 </div>
 <div id="ref-irving2024selection" class="csl-entry" role="listitem">
 <span class="nocase">Irving-Pease, Evan K, Alba Refoyo-Martı́nez, William Barrie, et al.</span> 2024. <span>“The Selection Landscape and Genetic Legacy of Ancient Eurasians.”</span> <em>Nature</em> 625 (7994): 312–20.
@@ -429,15 +569,50 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -516,7 +691,8 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -525,8 +701,69 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -540,6 +777,7 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -702,44 +940,54 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -838,7 +1086,48 @@ Santander, Cindy G, Alba Refoyo Martinez, and Jonas Meisner. 2024. <span>“Fast
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Alba Refoyo Martínez · Health Data Science Center, University of Copenhagen</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://dk.linkedin.com/in/albarefoyo">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/albarema">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=j4KBRm0AAAAJ">
+      <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://orcid.org/0000-0002-3674-4007">
+      <i class="bi bi-person-badge" role="img" aria-label="ORCID">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
