@@ -21,15 +21,13 @@ All materials I create — from workshops to web-based exercises — are freely 
 
 As part of the national **Health Data Science Sandbox Project**, I collaborate on building and maintaining containerized apps, Shiny tools, and training infrastructure used across Danish HPC systems — building training modules that combine notebooks, coding exercises, and interactive tutorials, all hosted on GitHub Pages using Quarto and fully version-controlled. A look at some of the projects I've been part of:
 
-::: {.app-grid}
-[Health Data Science](https://hds-sandbox.github.io/modules/#sandbox-hpc){.app-button}
+<div class="app-grid">
+<a class="app-button" href="https://hds-sandbox.github.io/modules/#sandbox-hpc"><span class="app-icon"><i class="bi bi-hdd-network"></i></span><span class="app-text"><span class="app-title">Health Data Science</span><span class="app-sub">Sandbox &amp; HPC modules</span></span><span class="app-arrow">↗</span></a>
+<a class="app-button" href="https://hds-sandbox.github.io/modules/#genomics"><span class="app-icon"><i class="bi bi-diagram-3"></i></span><span class="app-text"><span class="app-title">Genomics</span><span class="app-sub">Training modules</span></span><span class="app-arrow">↗</span></a>
+<a class="app-button" href="https://hds-sandbox.github.io/modules/#transcriptomics"><span class="app-icon"><i class="bi bi-bar-chart-line"></i></span><span class="app-text"><span class="app-title">Transcriptomics</span><span class="app-sub">Training modules</span></span><span class="app-arrow">↗</span></a>
+</div>
 
-[Genomics](https://hds-sandbox.github.io/modules/#genomics){.app-button}
-
-[Transcriptomics](https://hds-sandbox.github.io/modules/#transcriptomics){.app-button}
-:::
-
-<a class="app-button-full" href="https://hub.docker.com/u/hdssandbox"><i class="bi bi-box-seam me-2"></i>Browse all our apps on Docker Hub</a>
+<a class="app-button-full" href="https://hub.docker.com/u/hdssandbox"><i class="bi bi-box-seam"></i>Browse all our apps on Docker Hub <span class="app-arrow">↗</span></a>
 
 ## <i class="bi bi-chat-dots me-2"></i>Consulting & Advising
 

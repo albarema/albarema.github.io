@@ -10,8 +10,6 @@ bibliography: myref.bib
 ::: {.page-head}
 [Curriculum vitae]{.eyebrow}
 
-# CV
-
 Education, interests, talks and community work. The full version is available as a PDF.
 
 <a class="cv-download" href="./ARMCV.pdf" download="ARMCV.pdf"><i class="bi bi-download"></i> Download CV (PDF)</a>
